@@ -1,0 +1,255 @@
+@font-face {
+  font-family: 'Helvetica Regular';
+  src: url('../assets/fonts/helvetica_regular.otf') format('otf');
+  font-weight: 400;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'Helvetica Bold';
+  src: url('../assets/fonts/helvetica_bold.otf') format('otf');
+  font-weight: 700;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'Open-Sans Regular';
+  src: url('../assets/fonts/OpenSans-Regular.ttf') format('ttf');
+  font-weight: 400;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'Open-Sans SemiBold';
+  src: url('../assets/fonts/OpenSans-SemiBold.ttf') format('ttf');
+  font-weight: 600;
+  font-style: normal;
+}
+
+body {
+  font-family: 'Helvetica Regular', sans-serif;
+}
+
+.wrapper {
+  position: relative;
+  max-width: 1600px;
+  margin: 0 auto;
+}
+
+/* Styles for header */
+.header {
+  max-width: 1288px;
+  margin: 0 auto;
+}
+
+.info {
+  padding: 10px 0;
+}
+
+.info__list_item {
+  margin-right: 5rem;
+  padding: 8px 0;
+}
+
+.info__list_item:last-child {
+  margin-right: 0;
+}
+
+.address__text {
+  cursor: default;
+  padding-top: 4px;
+  font-size: 14px;
+  line-height: 120%;
+  color: #333;
+}
+
+.worktime__text {
+  cursor: default;
+  padding-top: 4px;
+  font-size: 14px;
+  line-height: 120%;
+  color: #333;
+}
+
+.contacts__text {
+  cursor: default;
+  padding-top: 4px;
+  font-size: 14px;
+  line-height: 120%;
+  color: #333;
+}
+
+.email__text {
+  cursor: default;
+  padding-top: 4px;
+  font-size: 14px;
+  line-height: 120%;
+  color: #333;
+}
+
+.social-media__icon:first-child {
+  margin-right: 12px !important;
+}
+
+/* Styles for navigation */
+.nav-link {
+  font-weight: 400;
+  font-size: 18px;
+  line-height: 120%;
+  color: #fff;
+}
+
+.nav-link:hover {
+  color: #f8ad1f;
+}
+
+.navigation {
+  background-color: #1a1919;
+  padding: 13px 0;
+}
+
+.container-fluid {
+  max-width: 1288px;
+}
+
+.navbar-nav {
+  margin-right: 6rem;
+  letter-spacing: 0.6px;
+}
+
+.nav-catalog {
+  display: flex;
+  padding: 8px 0;
+}
+
+.nav-catalog__svg {
+  margin-right: 10px;
+}
+
+.btn_call {
+  border-radius: 2rem;
+  width: 250px;
+  height: 3rem;
+  background: #f8ad1f;
+  font-size: 18px;
+  line-height: 100%;
+  color: #fff;
+}
+
+.btn_call:hover {
+  background: #ffd27e;
+}
+
+/* Styles for main section */
+.main {
+  max-width: 1600px;
+  height: 758px;
+  background-image: url('../assets/images/main-background.jpg');
+}
+
+/* Styles for slider section */
+.category {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 80px 141px 80px 156px;
+}
+
+.slider-image {
+  border-radius: 40px;
+  width: 628px;
+  height: 400px;
+  box-shadow: 0 4px 4px 0 rgba(0, 0, 0, 0.25);
+  background: #eee;
+}
+
+.carousel {
+  width: 1303px;
+  height: 470px;
+}
+
+.carousel-inner {
+  width: 1288px;
+  height: 470px;
+  overflow: hidden;
+}
+
+.carousel-item > .carousel-row {
+  justify-content: space-between;
+}
+
+.carousel-row {
+  display: flex;
+}
+
+.carousel-indicators {
+  flex-direction: column;
+  align-items: end;
+  right: -18px;
+  bottom: 100px;
+}
+
+.carousel-indicators > button {
+  margin-bottom: 5px;
+}
+
+.carousel-indicators [data-bs-target] {
+  width: 8px;
+  height: 8px;
+  border: solid 1px;
+  border-radius: 50%;
+}
+
+.carousel-indicators .active {
+  width: 8px;
+  height: 8px;
+  border-color: #ffffff;
+  background-color: #f8ad1f;
+}
+
+.carousel-card {
+  width: 628px;
+}
+
+.carousel-card-image-wrapper::after {
+  content: "";
+	width: 100%;
+	height: 100%;
+  border-radius: 40px;
+	position: absolute;
+	top: 0;
+	left: 0;
+	background: linear-gradient(360deg, #000 0%, rgba(0, 0, 0, 0) 100%);
+}
+
+.carousel-card-text {
+  position: absolute;
+  bottom: 42px;
+  left: 32px;
+  font-weight: 700;
+  font-size: 20px;
+  line-height: 120%;
+  color: #fff;
+  z-index: 2;
+}
+
+.carousel-card-arrow {
+  position: absolute;
+  bottom: 30px;
+  right: 30px;
+  z-index: 2;
+}
+
+.carousel-control-next, .carousel-control-prev {
+  top: 89%;
+  width: 50px;
+  height: 50px;
+}
+
+.carousel-control-prev {
+  left: 90%;
+}
+
+.carousel-control-next {
+  right: 0;
+}
